@@ -1,0 +1,11 @@
+Begin Object Class=/Script/Foliage.FoliageType_InstancedStaticMesh Name="SM_Trash_FoliageType"
+   Mesh=StaticMesh'"/Game/FutureSlums/Meshes/SM_Trash.SM_Trash"'
+   UpdateGuid=8F057B02462DD5DFA67A158651BD6387
+   Density=1.000000
+   MeshBounds=(Origin=(X=2.339909,Y=0.019126,Z=5.299326),BoxExtent=(X=20.985022,Y=5.384604,Z=5.384604),SphereRadius=21.664835)
+   LowBoundOriginRadius=(X=-6.371532,Y=0.019127,Z=12.273581)
+   CastShadow=False
+   ScaleCurve=(EditorCurveData=())
+   DensityFalloff=(FalloffCurve=(EditorCurveData=()))
+   bIncludeInHLOD=False
+End Object

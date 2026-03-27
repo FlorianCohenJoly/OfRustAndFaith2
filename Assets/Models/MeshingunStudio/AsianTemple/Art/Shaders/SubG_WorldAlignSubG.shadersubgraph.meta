@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 9ad7247e3926b844a9d443af60ff6772
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 60072b568d64c40a485e0fc55012dc9f, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 275998
+  packageName: Asian Temple Pack
+  packageVersion: 1.0
+  assetPath: Assets/MeshingunStudio/AsianTemple/Art/Shaders/SubG_WorldAlignSubG.shadersubgraph
+  uploadId: 650455

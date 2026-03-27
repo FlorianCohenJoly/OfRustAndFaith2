@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c1b24fc617ff4f14dbcf507469b9e5a5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301016
+  packageName: Warehouse - Abandoned Factory District
+  packageVersion: 
+  assetPath: Assets/Models/ScansFactory/Warehouse/Common/Mesh/Materials/mi_Lamp_01_02_Emissive.mat
+  uploadId: 0

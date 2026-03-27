@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cd217a7e3e5f65949b229818eb0a9207
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301016
+  packageName: Warehouse - Abandoned Factory District
+  packageVersion: 1.1
+  assetPath: Assets/Models/ScansFactory/Warehouse/URP/Environment/SteamEngine_01_URP/mi_SteamEngine_01_01_05.mat
+  uploadId: 782972

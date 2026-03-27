@@ -1,0 +1,10 @@
+Begin Object Class=/Script/Foliage.FoliageType_InstancedStaticMesh Name="SM_Stone_1_FoliageType"
+   Mesh=StaticMesh'"/Game/FutureSlums/Meshes/SM_Stone_1.SM_Stone_1"'
+   UpdateGuid=F6BD57A146860552473A908B0E2D2D4F
+   ScaleX=(Min=0.500000)
+   MeshBounds=(Origin=(X=0.462298,Y=0.735085,Z=1.631618),BoxExtent=(X=5.803550,Y=3.077885,Z=2.485345),SphereRadius=6.622157)
+   LowBoundOriginRadius=(X=1.359948,Y=0.987499,Z=5.661372)
+   ScaleCurve=(EditorCurveData=())
+   DensityFalloff=(FalloffCurve=(EditorCurveData=()))
+   bIncludeInHLOD=False
+End Object
